@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+</head>
+    <h1>Switch Statement</h1>
+
+    <button class="btn btn-info" onclick = "teamRank()">
+     Rank</button>
+              
+    <script>
+        function teamrank (){
+        var rank = "1st";
+
+        var message = "";
+
+        switch (true){
+            case (rank === "1st"): //compare
+                 message = "Champions!";
+                 break;
+             case (rank === "2nd"): //compare
+                 message = "Second Placer!";
+                 break;
+             case (rank === "3rd"): //compare
+                  message = "3rd Placer!";
+                 break;
+             case (rank === "4th"): //compare
+                 message = "4th Placer!";
+                 break;
+              default:
+                 message = "Rank not available at this time.";
+                   
+
+
+             }
+             alert(message);
+        }
+
+
+        let team = "Yellow"; //String
+
+        Switch (team){
+            case "Yellow":
+            alert("Go Yellow Tigers!");
+            break; 
+        case "Blue":
+        alert("Go Blue Bears! For the Win");
+        break;
+        case "Red":
+        alert("Go Red Bull Dogs! Laban!");
+        break;
+        case"Green":
+        alert("Go Green Hornets! Malakas!");
+        break;
+     default:
+        alert("Team could not be determined");
+        
+        }
+    </script>
+</body>
+</html>
